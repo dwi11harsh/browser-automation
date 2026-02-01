@@ -1,4 +1,4 @@
-import { chromium } from "playwright";
+import { chromium } from "patchright";
 
 function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
